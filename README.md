@@ -30,7 +30,7 @@ https://imprintfytechhub.com.np
 The apps are built in their own private repositories. The workflow **Publish newest APKs** copies only the
 newest APK file of every app in `apps.json` from that repository's latest release into this repository
 (no source code) — one release per app with a fixed tag, so the download links above never change.
-It runs every 6 hours; to run it now: **Actions → Publish newest APKs → Run workflow**.
+It runs every 30 minutes, so a new build shows up here within half an hour; to run it now: **Actions → Publish newest APKs → Run workflow**.
 
 **Adding a new app:** add a line to `apps.json` (tag, name, file, source repo, APK name in its releases)
 and a row to the table above.

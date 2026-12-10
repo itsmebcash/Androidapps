@@ -7,7 +7,7 @@ name: Publish newest APKs
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 */6 * * *"
+    - cron: "7,37 * * * *"
   push:
     branches: [main]
     paths: [apps.json, .github/workflows/publish.yml]
@@ -50,6 +50,8 @@ jobs:
             src_tag=$(jq -r .tag_name <<<"$rel"); date=$(jq -r '.published_at[0:10]' <<<"$rel")
             aid=$(jq -r --arg a "$asset" '[.assets[]|select(.name==$a)][0].id // empty' <<<"$rel")
             [ -z "$aid" ] && { echo "::warning::$name: no $asset in the latest release of $repo"; fail=$((fail+1)); continue; }
+            # a fixed "latest" release: date of the APK file itself, not of the release
+            [ "$src_tag" = "latest" ] && date=$(jq -r --arg a "$asset" '[.assets[]|select(.name==$a)][0].updated_at[0:10]' <<<"$rel")
             ver=$(sed -E 's/^v//' <<<"$src_tag"); [ "$ver" = "latest" ] && ver="$date"
             marker="build: $src_tag#$aid"
             cur=$(gh release view "$tag" --json body --jq .body 2>/dev/null || true)
