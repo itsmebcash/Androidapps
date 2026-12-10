@@ -27,12 +27,22 @@ https://imprintfytechhub.com.np
 
 ## For maintainers
 
-The apps are built in their own (private) repositories. To publish a new version here, upload the APK to the
-app's release in this repo, replacing the old file and updating the release title with the version, e.g.:
+The apps are built in their own private repositories. The workflow **Publish newest APKs** copies only the
+newest APK file of every app in `apps.json` from that repository's latest release into this repository
+(no source code) — one release per app with a fixed tag, so the download links above never change.
+It runs every 6 hours; to run it now: **Actions → Publish newest APKs → Run workflow**.
 
-```
-gh release upload walkie-talkie WalkieTalkie.apk --clobber -R itsmebcash/Androidapps
-gh release edit walkie-talkie --title "Walkie Talkie 1.0.2" -R itsmebcash/Androidapps
-```
+**Adding a new app:** add a line to `apps.json` (tag, name, file, source repo, APK name in its releases)
+and a row to the table above.
 
-Keep one release per app with a fixed tag (the app's name), so the download links above never change.
+**One-time setup — the read-only token**
+
+1. GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token.
+2. Name `Androidapps publisher`, expiration 1 year. Repository access: **Only select repositories** →
+   the app repositories in `apps.json`.
+3. Repository permissions → **Contents: Read-only** (nothing else). Generate and copy the token.
+4. In this repo: Settings → Secrets and variables → Actions → **New repository secret**,
+   name `APPS_READ_TOKEN`, paste the token.
+5. Actions → Publish newest APKs → **Run workflow**.
+
+Secrets are never shown, also in a public repo.

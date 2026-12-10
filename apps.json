@@ -1,0 +1,10 @@
+[
+  {"tag": "walkie-talkie",  "name": "Walkie Talkie",         "file": "WalkieTalkie.apk", "repo": "Walkietalkie",           "asset": "WalkieTalkie.apk"},
+  {"tag": "yaad",           "name": "Yaad",                  "file": "Yaad.apk",         "repo": "Yaad",                   "asset": "Yaad.apk"},
+  {"tag": "sampark",        "name": "Sampark",               "file": "Sampark.apk",      "repo": "sampark",                "asset": "Sampark.apk"},
+  {"tag": "mantra-player",  "name": "Mantra Player & Radio", "file": "MantraPlayer.apk", "repo": "Bcash-Player",           "asset": "MantraPlayer.apk"},
+  {"tag": "ghar-tv",        "name": "Ghar TV",               "file": "GharTV.apk",       "repo": "ghar-tv-v2",             "asset": "GharTV.apk"},
+  {"tag": "ghar-tv-mobile", "name": "Ghar TV Mobile",        "file": "GharTVMobile.apk", "repo": "ghar-tv-mobile",         "asset": "GharTVMobile.apk"},
+  {"tag": "ghar-radio",     "name": "Ghar Radio",            "file": "GharRadio.apk",    "repo": "ghar-radio-blackscreen", "asset": "GharRadio.apk"},
+  {"tag": "ghar-launcher",  "name": "Ghar Launcher",         "file": "GharLauncher.apk", "repo": "ghar-launcher-v2",       "asset": "GharLauncher.apk"}
+]
