@@ -1,6 +1,7 @@
 [
   {"tag": "walkie-talkie", "name": "Walkie Talkie", "file": "WalkieTalkie.apk", "repo": "Walkietalkie", "asset": "WalkieTalkie.apk"},
   {"tag": "timekeeper", "name": "Timekeeper", "file": "Timekeeper.apk", "repo": "Timekeeper", "asset": "Timekeeper.apk"},
+  {"tag": "merocard", "name": "MeroCard", "file": "MeroCard.apk", "repo": "MeroCard", "asset": "MeroCard.apk"},
   {"tag": "yaad", "name": "Yaad", "file": "Yaad.apk", "repo": "Yaad", "asset": "Yaad.apk"},
   {"tag": "sampark", "name": "Sampark", "file": "Sampark.apk", "repo": "sampark", "asset": "Sampark.apk"},
   {"tag": "mantra-player", "name": "Mantra Player & Radio", "file": "MantraPlayer.apk", "repo": "Bcash-Player", "asset": "MantraPlayer.apk"},
