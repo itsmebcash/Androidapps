@@ -55,7 +55,8 @@ jobs:
             [ "$src_tag" = "latest" ] && date=$(jq -r --arg a "$asset" '[.assets[]|select(.name==$a)][0].updated_at[0:10]' <<<"$rel")
             ver=$(sed -E 's/^v//' <<<"$src_tag"); [ "$ver" = "latest" ] && ver="$date"
             # "last updated" for the website: the time and first line of the commit this build came from
-            c=$(GH_TOKEN="$SRC" gh api "repos/$OWNER/$repo/commits/$src_tag" --jq '{at: .commit.committer.date, note: (.commit.message | split("\n")[0])}' 2>/dev/null || echo '{}')
+            ref="$src_tag"; [ "$src_tag" = "latest" ] && ref="HEAD"   # a reused "latest" tag can point to an old commit
+            c=$(GH_TOKEN="$SRC" gh api "repos/$OWNER/$repo/commits/$ref" --jq '{at: .commit.committer.date, note: (.commit.message | split("\n")[0])}' 2>/dev/null || echo '{}')
             jq --arg t "$tag" --arg n "$name" --arg v "$ver" --arg d "$date" --argjson c "$c" \
               '.[$t] = {name: $n, version: $v, date: ($c.at // $d), note: ($c.note // "")}' /tmp/updates.json > /tmp/u.json && mv /tmp/u.json /tmp/updates.json
             marker="build: $src_tag#$aid"
