@@ -1,0 +1,62 @@
+{
+  "ghar-launcher": {
+    "date": "2026-11-27T10:55:27Z",
+    "name": "Ghar Launcher",
+    "note": "Build: publish the APK to the latest release (artifact storage can be full)",
+    "version": "2026-11-27"
+  },
+  "ghar-radio": {
+    "date": "2026-11-30T15:00:43Z",
+    "name": "Ghar Radio",
+    "note": "Ghar Radio 1.0: a radio home app for the TV that talks — lists, stations and favourites by remote and voice",
+    "version": "2026-12-10"
+  },
+  "ghar-tv": {
+    "date": "2026-11-27T15:41:21Z",
+    "name": "Ghar TV",
+    "note": "Build: also publish GharTV.apk to the latest release",
+    "version": "2026-11-27"
+  },
+  "ghar-tv-mobile": {
+    "date": "2026-10-31T18:58:23Z",
+    "name": "Ghar TV Mobile",
+    "note": "Ghar TV Mobile 1.0: swipe-up live TV feed for phones",
+    "version": "2026-12-10"
+  },
+  "mantra-player": {
+    "date": "2026-12-10T17:10:54Z",
+    "name": "Mantra Player & Radio",
+    "note": "Hold pause: pause at the end of this song, or after its repeats",
+    "version": "1.0.50"
+  },
+  "merocard": {
+    "date": "2026-12-14T14:08:27Z",
+    "name": "MeroCard",
+    "note": "Remove phone-to-phone NFC (Play Protect blocks it); add Write card to NFC sticker",
+    "version": "1.0.2"
+  },
+  "sampark": {
+    "date": "2026-11-27T15:16:27Z",
+    "name": "Sampark",
+    "note": "Home: big ON/OFF button next to Help to start or stop Sampark",
+    "version": "1.0.6"
+  },
+  "timekeeper": {
+    "date": "2026-12-11T16:04:12Z",
+    "name": "Timekeeper",
+    "note": "Update checks twice a day in the background",
+    "version": "1.0.3"
+  },
+  "walkie-talkie": {
+    "date": "2026-12-12T12:13:10Z",
+    "name": "Walkie Talkie",
+    "note": "Stay connected in the background",
+    "version": "1.0.14"
+  },
+  "yaad": {
+    "date": "2026-12-16T11:21:04Z",
+    "name": "Yaad",
+    "note": "WhatsApp reminders for several people: send to each in turn, or tick chats in WhatsApp",
+    "version": "1.0.7"
+  }
+}
