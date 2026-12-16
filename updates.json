@@ -1,26 +1,26 @@
 {
   "ghar-launcher": {
-    "date": "2026-11-27T10:55:27Z",
+    "date": "2026-11-27T11:54:02Z",
     "name": "Ghar Launcher",
-    "note": "Build: publish the APK to the latest release (artifact storage can be full)",
+    "note": "Fix a typo in the request header line",
     "version": "2026-11-27"
   },
   "ghar-radio": {
-    "date": "2026-11-30T15:00:43Z",
+    "date": "2026-12-10T13:10:38Z",
     "name": "Ghar Radio",
-    "note": "Ghar Radio 1.0: a radio home app for the TV that talks — lists, stations and favourites by remote and voice",
+    "note": "Phone stop: stop and release the phone's player completely",
     "version": "2026-12-10"
   },
   "ghar-tv": {
-    "date": "2026-11-27T15:41:21Z",
+    "date": "2026-11-27T17:18:35Z",
     "name": "Ghar TV",
-    "note": "Build: also publish GharTV.apk to the latest release",
+    "note": "Radio: favourite heart sits next to its words, centred",
     "version": "2026-11-27"
   },
   "ghar-tv-mobile": {
-    "date": "2026-10-31T18:58:23Z",
+    "date": "2026-12-10T14:32:43Z",
     "name": "Ghar TV Mobile",
-    "note": "Ghar TV Mobile 1.0: swipe-up live TV feed for phones",
+    "note": "Ghar TV Mobile 3.5: play / pause button works in full screen; new picture shape Original (the channel's own size and shape)",
     "version": "2026-12-10"
   },
   "mantra-player": {
