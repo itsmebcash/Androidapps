@@ -42,6 +42,7 @@ jobs:
         run: |
           set -u
           ok=0; fail=0
+          echo '{}' > /tmp/updates.json
           while read -r app; do
             tag=$(jq -r .tag <<<"$app"); name=$(jq -r .name <<<"$app"); file=$(jq -r .file <<<"$app")
             repo=$(jq -r .repo <<<"$app"); asset=$(jq -r .asset <<<"$app")
@@ -53,6 +54,10 @@ jobs:
             # a fixed "latest" release: date of the APK file itself, not of the release
             [ "$src_tag" = "latest" ] && date=$(jq -r --arg a "$asset" '[.assets[]|select(.name==$a)][0].updated_at[0:10]' <<<"$rel")
             ver=$(sed -E 's/^v//' <<<"$src_tag"); [ "$ver" = "latest" ] && ver="$date"
+            # "last updated" for the website: the time and first line of the commit this build came from
+            c=$(GH_TOKEN="$SRC" gh api "repos/$OWNER/$repo/commits/$src_tag" --jq '{at: .commit.committer.date, note: (.commit.message | split("\n")[0])}' 2>/dev/null || echo '{}')
+            jq --arg t "$tag" --arg n "$name" --arg v "$ver" --arg d "$date" --argjson c "$c" \
+              '.[$t] = {name: $n, version: $v, date: ($c.at // $d), note: ($c.note // "")}' /tmp/updates.json > /tmp/u.json && mv /tmp/u.json /tmp/updates.json
             marker="build: $src_tag#$aid"
             cur=$(gh release view "$tag" --json body --jq .body 2>/dev/null || true)
             if grep -qF "$marker" <<<"$cur"; then echo "up to date ($ver)"; ok=$((ok+1)); continue; fi
@@ -68,4 +73,13 @@ jobs:
             echo "published $name $ver"; ok=$((ok+1))
           done < <(jq -c '.[]' apps.json)
           echo "done: $ok ok, $fail failed"
+          # updates.json: read by imprintfytechhub.com.np to show "Last updated" on each app
+          jq -S . /tmp/updates.json > updates.json
+          if ! git diff --quiet -- updates.json 2>/dev/null || ! git ls-files --error-unmatch updates.json >/dev/null 2>&1; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add updates.json
+            git commit -q -m "Update updates.json"
+            git pull -q --rebase origin main && git push -q origin main || echo "::warning::could not push updates.json"
+          fi
           [ "$fail" -eq 0 ]
