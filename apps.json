@@ -3,6 +3,7 @@
   {"tag": "timekeeper", "name": "Timekeeper", "file": "Timekeeper.apk", "repo": "Timekeeper", "asset": "Timekeeper.apk"},
   {"tag": "merocard", "name": "MeroCard", "file": "MeroCard.apk", "repo": "MeroCard", "asset": "MeroCard.apk"},
   {"tag": "yaad", "name": "Yaad", "file": "Yaad.apk", "repo": "Yaad", "asset": "Yaad.apk"},
+  {"tag": "tarkari-bajar", "name": "Tarkari Bajar", "file": "TarkariBajar.apk", "repo": "TarkariBazaar", "asset": "TarkariBajar.apk"},
   {"tag": "sampark", "name": "Sampark", "file": "Sampark.apk", "repo": "sampark", "asset": "Sampark.apk"},
   {"tag": "mantra-player", "name": "Mantra Player & Radio", "file": "MantraPlayer.apk", "repo": "Bcash-Player", "asset": "MantraPlayer.apk"},
   {"tag": "ghar-tv", "name": "Ghar TV", "file": "GharTV.apk", "repo": "ghar-tv-v2", "asset": "GharTV.apk"},
