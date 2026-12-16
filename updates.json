@@ -41,6 +41,12 @@
     "note": "Home: big ON/OFF button next to Help to start or stop Sampark",
     "version": "1.0.6"
   },
+  "tarkari-bajar": {
+    "date": "2026-12-16T13:01:06Z",
+    "name": "Tarkari Bajar",
+    "note": "Tarkari Bajar prototype app: Eat Local, Farm Locally",
+    "version": "1.0.1"
+  },
   "timekeeper": {
     "date": "2026-12-11T16:04:12Z",
     "name": "Timekeeper",
