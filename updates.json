@@ -42,10 +42,10 @@
     "version": "1.0.6"
   },
   "tarkari-bajar": {
-    "date": "2026-12-16T13:01:06Z",
+    "date": "2026-12-16T13:06:16Z",
     "name": "Tarkari Bajar",
-    "note": "Tarkari Bajar prototype app: Eat Local, Farm Locally",
-    "version": "1.0.1"
+    "note": "Page: product picture size on wide screens",
+    "version": "1.0.2"
   },
   "timekeeper": {
     "date": "2026-12-11T16:04:12Z",
