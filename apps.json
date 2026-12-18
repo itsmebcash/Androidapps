@@ -2,6 +2,7 @@
   {"tag": "walkie-talkie", "name": "Walkie Talkie", "file": "WalkieTalkie.apk", "repo": "Walkietalkie", "asset": "WalkieTalkie.apk"},
   {"tag": "timekeeper", "name": "Timekeeper", "file": "Timekeeper.apk", "repo": "Timekeeper", "asset": "Timekeeper.apk"},
   {"tag": "merocard", "name": "MeroCard", "file": "MeroCard.apk", "repo": "MeroCard", "asset": "MeroCard.apk"},
+  {"tag": "sound-booster", "name": "Sound Booster", "file": "SoundBooster.apk", "repo": "SoundBooster", "asset": "SoundBooster.apk"},
   {"tag": "yaad", "name": "Yaad", "file": "Yaad.apk", "repo": "Yaad", "asset": "Yaad.apk"},
   {"tag": "tarkari-bajar", "name": "Tarkari Bajar", "file": "TarkariBajar.apk", "repo": "TarkariBazaar", "asset": "TarkariBajar.apk"},
   {"tag": "sampark", "name": "Sampark", "file": "Sampark.apk", "repo": "sampark", "asset": "Sampark.apk"},
