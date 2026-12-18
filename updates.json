@@ -41,6 +41,12 @@
     "note": "Home: big ON/OFF button next to Help to start or stop Sampark",
     "version": "1.0.6"
   },
+  "sound-booster": {
+    "date": "2026-12-18T14:15:20Z",
+    "name": "Sound Booster",
+    "note": "Sound Booster: volume boost and sound presets for phones, tablets and Android TV",
+    "version": "1.0.1"
+  },
   "tarkari-bajar": {
     "date": "2026-12-16T13:06:16Z",
     "name": "Tarkari Bajar",
