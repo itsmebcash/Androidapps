@@ -1,8 +1,8 @@
 {
   "ghar-launcher": {
-    "date": "2026-11-27T11:54:02Z",
+    "date": "2026-12-18T10:12:14Z",
     "name": "Ghar Launcher",
-    "note": "Fix a typo in the request header line",
+    "note": "Keep build artifacts 3 days (APK is in the release; artifact storage was full)",
     "version": "2026-11-27"
   },
   "ghar-radio": {
@@ -12,15 +12,15 @@
     "version": "2026-12-10"
   },
   "ghar-tv": {
-    "date": "2026-11-27T17:18:35Z",
+    "date": "2026-12-18T10:12:08Z",
     "name": "Ghar TV",
-    "note": "Radio: favourite heart sits next to its words, centred",
+    "note": "Keep build artifacts 3 days (APK is in the release; artifact storage was full)",
     "version": "2026-11-27"
   },
   "ghar-tv-mobile": {
-    "date": "2026-12-10T14:32:43Z",
+    "date": "2026-12-18T10:12:11Z",
     "name": "Ghar TV Mobile",
-    "note": "Ghar TV Mobile 3.5: play / pause button works in full screen; new picture shape Original (the channel's own size and shape)",
+    "note": "Keep build artifacts 3 days (APK is in the release; artifact storage was full)",
     "version": "2026-12-10"
   },
   "mantra-player": {
