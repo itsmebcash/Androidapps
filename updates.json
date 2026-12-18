@@ -42,10 +42,10 @@
     "version": "1.0.6"
   },
   "sound-booster": {
-    "date": "2026-12-18T14:34:18Z",
+    "date": "2026-12-18T14:51:29Z",
     "name": "Sound Booster",
-    "note": "Fix crash when sliding: apply sound in-process (no service restart per step), don't rebuild the screen under the finger, guard effects; crash report card",
-    "version": "1.0.3"
+    "note": "Boost up to +200% (+24 dB); surround widens left/right; new Wide Stereo preset",
+    "version": "1.0.4"
   },
   "tarkari-bajar": {
     "date": "2026-12-16T13:06:16Z",
