@@ -42,10 +42,10 @@
     "version": "1.0.6"
   },
   "sound-booster": {
-    "date": "2026-12-18T14:15:20Z",
+    "date": "2026-12-18T14:22:24Z",
     "name": "Sound Booster",
-    "note": "Sound Booster: volume boost and sound presets for phones, tablets and Android TV",
-    "version": "1.0.1"
+    "note": "Notification controls: previous/next preset and volume boost down/up",
+    "version": "1.0.2"
   },
   "tarkari-bajar": {
     "date": "2026-12-16T13:06:16Z",
