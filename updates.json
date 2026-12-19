@@ -18,10 +18,10 @@
     "version": "2026-12-18"
   },
   "ghar-tv-mobile": {
-    "date": "2026-12-18T10:12:11Z",
+    "date": "2026-12-19T11:00:22Z",
     "name": "Ghar TV Mobile",
-    "note": "Keep build artifacts 3 days (APK is in the release; artifact storage was full)",
-    "version": "2026-12-18"
+    "note": "Ghar TV Mobile 3.6: Sargam list in Radio — public Sargam radios via their .mp3 stream (live shows included)",
+    "version": "2026-12-19"
   },
   "mantra-player": {
     "date": "2026-12-10T17:10:54Z",
