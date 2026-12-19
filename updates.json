@@ -6,9 +6,9 @@
     "version": "2026-12-18"
   },
   "ghar-radio": {
-    "date": "2026-12-19T07:01:03Z",
+    "date": "2026-12-19T07:28:56Z",
     "name": "Ghar Radio",
-    "note": "Ghar Radio 2.6: hold OK then right = favourite, left = dislike (hidden on this TV, reported to Sargam, OK to undo); Sargam channels reload when songs are added",
+    "note": "Fix build: emptyList name clash",
     "version": "2026-12-19"
   },
   "ghar-tv": {
