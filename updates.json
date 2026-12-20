@@ -24,10 +24,10 @@
     "version": "2026-12-19"
   },
   "mantra-player": {
-    "date": "2026-12-10T17:10:54Z",
+    "date": "2026-12-20T16:25:30Z",
     "name": "Mantra Player & Radio",
-    "note": "Hold pause: pause at the end of this song, or after its repeats",
-    "version": "1.0.50"
+    "note": "Build: artifact upload may fail (storage full) without stopping the release",
+    "version": "1.0.54"
   },
   "merocard": {
     "date": "2026-12-14T14:08:27Z",
