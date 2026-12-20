@@ -66,9 +66,9 @@
     "version": "1.0.14"
   },
   "yaad": {
-    "date": "2026-12-20T16:13:50Z",
+    "date": "2026-12-20T16:35:31Z",
     "name": "Yaad",
-    "note": "In-app updates: finds a new version by itself on launch (banner), Update button in Settings",
-    "version": "1.0.10"
+    "note": "Postpone or cancel from the notification and the alarm screen (10 min … tomorrow, pick a time; skip once or stop a repeating one)",
+    "version": "1.0.11"
   }
 }
