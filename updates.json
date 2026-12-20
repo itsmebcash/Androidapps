@@ -66,9 +66,9 @@
     "version": "1.0.14"
   },
   "yaad": {
-    "date": "2026-12-20T16:02:39Z",
+    "date": "2026-12-20T16:13:50Z",
     "name": "Yaad",
-    "note": "AI understanding (Gemini, free, through imprintfytechhub.com.np/yaad/ai.php); offline reader as fallback; Settings switch",
-    "version": "1.0.9"
+    "note": "In-app updates: finds a new version by itself on launch (banner), Update button in Settings",
+    "version": "1.0.10"
   }
 }
