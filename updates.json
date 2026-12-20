@@ -66,9 +66,9 @@
     "version": "1.0.14"
   },
   "yaad": {
-    "date": "2026-12-18T10:44:21Z",
+    "date": "2026-12-20T16:02:39Z",
     "name": "Yaad",
-    "note": "Material Design 3 look: colour roles, light and dark from the phone, pill buttons, filled cards, large FAB mic",
-    "version": "1.0.8"
+    "note": "AI understanding (Gemini, free, through imprintfytechhub.com.np/yaad/ai.php); offline reader as fallback; Settings switch",
+    "version": "1.0.9"
   }
 }
