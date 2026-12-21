@@ -66,9 +66,9 @@
     "version": "1.0.14"
   },
   "yaad": {
-    "date": "2026-12-20T16:35:31Z",
+    "date": "2026-12-21T03:43:23Z",
     "name": "Yaad",
-    "note": "Postpone or cancel from the notification and the alarm screen (10 min … tomorrow, pick a time; skip once or stop a repeating one)",
-    "version": "1.0.11"
+    "note": "Type box closes by itself after a reminder is sent",
+    "version": "1.0.12"
   }
 }
