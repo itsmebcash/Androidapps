@@ -66,9 +66,9 @@
     "version": "1.0.14"
   },
   "yaad": {
-    "date": "2026-12-21T03:43:23Z",
+    "date": "2026-12-22T07:30:34Z",
     "name": "Yaad",
-    "note": "Type box closes by itself after a reminder is sent",
-    "version": "1.0.12"
+    "note": "Sync between devices with a sync code (same reminders on phones and the website)",
+    "version": "1.0.13"
   }
 }
