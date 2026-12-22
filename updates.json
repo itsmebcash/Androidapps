@@ -12,15 +12,15 @@
     "version": "2026-12-19"
   },
   "ghar-tv": {
-    "date": "2026-12-22T07:54:31Z",
+    "date": "2026-12-22T09:04:57Z",
     "name": "Ghar TV",
-    "note": "International: called Home TV in English, follows the device's language (Nepali in Nepal), viewer's own country's channels first",
+    "note": "Outside Nepal: Local is the viewer's own country and For You starts with it, then international favourites (Nepal unchanged)",
     "version": "2026-12-22"
   },
   "ghar-tv-mobile": {
-    "date": "2026-12-22T07:54:33Z",
+    "date": "2026-12-22T09:04:59Z",
     "name": "Ghar TV Mobile",
-    "note": "International: called Home TV in English, follows the device's language (Nepali in Nepal), viewer's own country's channels first",
+    "note": "Outside Nepal: Local is the viewer's own country and For You starts with it, then international favourites (Nepal unchanged)",
     "version": "2026-12-22"
   },
   "mantra-player": {
