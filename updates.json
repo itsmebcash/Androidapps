@@ -12,16 +12,16 @@
     "version": "2026-12-19"
   },
   "ghar-tv": {
-    "date": "2026-12-18T10:12:08Z",
+    "date": "2026-12-22T07:54:31Z",
     "name": "Ghar TV",
-    "note": "Keep build artifacts 3 days (APK is in the release; artifact storage was full)",
-    "version": "2026-12-18"
+    "note": "International: called Home TV in English, follows the device's language (Nepali in Nepal), viewer's own country's channels first",
+    "version": "2026-12-22"
   },
   "ghar-tv-mobile": {
-    "date": "2026-12-19T11:00:22Z",
+    "date": "2026-12-22T07:54:33Z",
     "name": "Ghar TV Mobile",
-    "note": "Ghar TV Mobile 3.6: Sargam list in Radio — public Sargam radios via their .mp3 stream (live shows included)",
-    "version": "2026-12-19"
+    "note": "International: called Home TV in English, follows the device's language (Nepali in Nepal), viewer's own country's channels first",
+    "version": "2026-12-22"
   },
   "mantra-player": {
     "date": "2026-12-20T16:25:30Z",
