@@ -24,10 +24,10 @@
     "version": "2026-12-22"
   },
   "mantra-player": {
-    "date": "2026-12-25T17:44:41Z",
+    "date": "2026-12-25T18:01:02Z",
     "name": "Mantra Player & Radio",
-    "note": "Particles: stay in time after pause/resume, react faster to the beat",
-    "version": "1.0.58"
+    "note": "Spatial 3D, Cinema 3D and Temple hall sound; phone spatial audio shortcut",
+    "version": "1.0.60"
   },
   "merocard": {
     "date": "2026-12-14T14:08:27Z",
