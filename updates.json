@@ -24,10 +24,10 @@
     "version": "2026-12-22"
   },
   "mantra-player": {
-    "date": "2026-12-26T02:20:08Z",
+    "date": "2026-12-26T04:05:43Z",
     "name": "Mantra Player & Radio",
-    "note": "Particles: slow calm drift, blink with the beat",
-    "version": "1.0.61"
+    "note": "Shuffle: a new random order and a new song every time it is turned on",
+    "version": "1.0.63"
   },
   "merocard": {
     "date": "2026-12-14T14:08:27Z",
