@@ -6,10 +6,10 @@
     "version": "2026-12-18"
   },
   "ghar-radio": {
-    "date": "2026-12-19T07:28:56Z",
+    "date": "2026-12-26T05:04:08Z",
     "name": "Ghar Radio",
-    "note": "Fix build: emptyList name clash",
-    "version": "2026-12-19"
+    "note": "Play from phone: equalizer, 3D sound, song volume and shuffle",
+    "version": "2026-12-26"
   },
   "ghar-tv": {
     "date": "2026-12-22T09:04:57Z",
@@ -24,10 +24,10 @@
     "version": "2026-12-22"
   },
   "mantra-player": {
-    "date": "2026-12-26T04:17:06Z",
+    "date": "2026-12-26T05:04:05Z",
     "name": "Mantra Player & Radio",
-    "note": "Shuffle: reshuffle after the button press is handled; safer next-song lookup",
-    "version": "1.0.64"
+    "note": "Shuffle and equalizer while playing on Ghar Radio",
+    "version": "1.0.65"
   },
   "merocard": {
     "date": "2026-12-14T14:08:27Z",
